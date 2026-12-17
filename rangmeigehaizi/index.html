@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西瓜福利院福利_西瓜福利院福利公益项目_西瓜福利院福利志愿者招募</title>
+<meta name="description" content="西瓜福利院福利公益项目官网，聚焦西瓜福利院福利关怀服务、志愿者招募与爱心捐赠，为城市困境儿童提供营养补给与成长支持">
+<meta name="keywords" content="西瓜福利院福利,西瓜福利院福利公益项目,西瓜福利院福利志愿者招募,西瓜福利院福利捐赠">
+<meta name="author" content="西瓜福利院福利公益项目">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="西瓜福利院福利_西瓜福利院福利公益项目_西瓜福利院福利志愿者招募">
+<meta property="og:description" content="西瓜福利院福利公益项目，专注困境儿童的营养补给、陪伴陪伴与成长支持，长期开放志愿者招募与爱心捐赠通道。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.org/">
+<style>
+:root{
+  --brand:#1f7a4d;
+  --brand-2:#2ea36a;
+  --brand-3:#a8e6c1;
+  --brand-deep:#0f4d31;
+  --accent:#e8582f;
+  --accent-2:#ffd166;
+  --ink:#16241d;
+  --ink-2:#3d5148;
+  --ink-3:#6c8079;
+  --line:#dce6e0;
+  --bg:#f4f9f6;
+  --bg-2:#e9f4ee;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(15,77,49,.10);
+  --shadow-lg:0 18px 48px rgba(15,77,49,.16);
+  --radius:16px;
+  --radius-sm:10px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:4px}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+section{scroll-margin-top:88px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:50% 50% 46% 46%;
+  background:radial-gradient(circle at 32% 28%,var(--brand-3),var(--brand-2) 62%,var(--brand));
+  box-shadow:inset 0 -6px 10px rgba(15,77,49,.35);
+  position:relative;flex:0 0 auto;
+}
+.logo .mark::after{
+  content:"";position:absolute;left:50%;top:-7px;width:12px;height:10px;transform:translateX(-50%);
+  background:var(--brand-deep);clip-path:polygon(0 100%,50% 0,100% 100%);
+  opacity:.85;border-radius:2px;
+}
+.logo span.kw{border-bottom:2px dashed var(--brand-3);padding-bottom:1px}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-deep)}
+.site-nav{margin-left:auto}
+.site-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-2);font-weight:600;transition:.22s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--bg-2);color:var(--brand-deep)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(168,230,193,.75),transparent 70%),
+    radial-gradient(700px 380px at 8% 92%,rgba(255,209,102,.42),transparent 70%),
+    linear-gradient(160deg,#eefaf3 0%,#dff2e7 48%,#f4f9f6 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(31,122,77,.14) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.55;pointer-events:none;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .85rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.hero .eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;font-style:normal}
+.hero h1 .hi{color:var(--brand);position:relative}
+.hero h1 .hi::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;
+  background:linear-gradient(90deg,rgba(255,209,102,.85),rgba(168,230,193,.35));
+  z-index:-1;border-radius:4px;
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:0;border-radius:12px;padding:.72rem 1.3rem;font-size:.97rem;font-weight:700;
+  cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,122,77,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 12px 26px rgba(15,77,49,.3);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid var(--brand-3)}
+.btn-ghost:hover{background:var(--bg-2);transform:translateY(-2px);color:var(--brand-deep)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.9rem}
+.hero-stats .st b{display:block;font-size:1.45rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats .st span{font-size:.84rem;color:var(--ink-3)}
+.hero-card{
+  background:#fff;border-radius:22px;padding:.9rem;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);transform:rotate(1.2deg);transition:transform .3s;
+}
+.hero-card:hover{transform:rotate(0deg) translateY(-4px)}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card .cap{padding:.75rem .5rem .3rem;font-size:.86rem;color:var(--ink-3);line-height:1.6}
+.hero-card .cap strong{color:var(--brand-deep)}
+
+/* ---------- section base ---------- */
+.section{padding:3.4rem 0}
+.section.alt{background:var(--bg-2)}
+.section-head{max-width:760px;margin-bottom:1.9rem}
+.section-head .kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);
+  text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+
+/* ---------- pillars ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:0 4px 14px rgba(15,77,49,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;left:0;top:0;height:4px;width:0;
+  background:linear-gradient(90deg,var(--brand),var(--accent-2));
+  transition:width .35s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card:hover::before{width:100%}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--bg-2);color:var(--brand-deep);font-size:1.3rem;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.4rem;color:var(--brand-deep)}
+.card p{font-size:.95rem;color:var(--ink-2);margin-bottom:0}
+
+/* ---------- filter + list ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.3rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:.4rem .7rem;flex:1 1 260px;max-width:420px;transition:border-color .2s,box-shadow .2s}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(46,163,106,.14)}
+.search-box input{border:0;outline:0;background:transparent;font-family:inherit;font-size:.95rem;width:100%;color:var(--ink);padding:.3rem 0}
+.search-box .s-ico{color:var(--ink-3)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .85rem;font-size:.85rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-deep);background:var(--bg-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.86rem;color:var(--ink-3);margin-bottom:.9rem;min-height:1.4em}
+
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.story:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.story .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--bg-2)}
+.story .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.story:hover .thumb img{transform:scale(1.06)}
+.story .tagline{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-deep);font-size:.75rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;
+}
+.story .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.story h3{font-size:1.05rem;margin:0;color:var(--brand-deep)}
+.story .meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.6rem;flex-wrap:wrap}
+.story p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.story .acts{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:.3rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:10px;padding:.3rem .6rem;font-size:.82rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand-3);color:var(--brand-deep);background:var(--bg-2)}
+.mini-btn.liked{background:#fdece6;border-color:var(--accent);color:#b8371a}
+.mini-btn.saved{background:#fff6dd;border-color:var(--accent-2);color:#8a6200}
+.mini-btn:active{transform:scale(.96)}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-3);
+  border:1.5px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- timeline / process ---------- */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:56px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;transition:.25s;
+}
+.timeline li:hover{transform:translateX(4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.timeline .num{
+  width:56px;height:56px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(150deg,var(--brand-2),var(--brand));color:#fff;
+  font-weight:800;font-size:1.05rem;box-shadow:0 8px 18px rgba(31,122,77,.25);
+}
+.timeline h3{margin:.1rem 0 .3rem;font-size:1.05rem;color:var(--brand-deep)}
+.timeline p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+/* ---------- split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split .txt h2{margin-top:0}
+.split ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.65rem}
+.split ul li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2)}
+.split ul li::before{content:"✓";color:var(--brand);font-weight:800;flex:0 0 auto}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:860px}
+details.q{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:.15rem 1rem;transition:border-color .2s,box-shadow .2s;
+}
+details.q[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+details.q summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand-2);transition:transform .25s;flex:0 0 auto;
+}
+details.q[open] summary::after{transform:rotate(45deg)}
+details.q .a{padding:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* ---------- donate / contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.panel h3{color:var(--brand-deep)}
+.form-row{display:grid;gap:.35rem;margin-bottom:.9rem}
+.form-row label{font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.form-row input,.form-row select,.form-row textarea{
+  width:100%;border:1.5px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font-family:inherit;font-size:.95rem;color:var(--ink);background:#fff;transition:.2s;
+}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{
+  outline:0;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(46,163,106,.14);
+}
+.form-row textarea{resize:vertical;min-height:96px}
+.form-msg{font-size:.86rem;margin-top:.6rem;min-height:1.3em;color:var(--brand-deep);font-weight:600}
+
+.info-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.info-list li{
+  display:flex;gap:.8rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2);
+  padding:.8rem .9rem;border-radius:12px;background:var(--bg);border:1px solid var(--line);
+}
+.info-list .dot{width:10px;height:10px;border-radius:50%;background:var(--brand-2);margin-top:.55rem;flex:0 0 auto}
+
+/* ---------- toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.72rem 1.25rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:99;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:linear-gradient(165deg,var(--brand-deep),#0a3a25);
+  color:#d9efe3;padding:3rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{color:#a9cdbb;font-size:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#c6e7d5;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#8fb8a4;
+}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem;gap:1.8rem}
+  .hero-card{transform:none;max-width:520px}
+  .grid-3,.story-grid{grid-template-columns:repeat(2,1fr)}
+  .split,.contact-grid{grid-template-columns:1fr;gap:1.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 1.25rem 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.65rem .8rem}
+  .grid-3,.story-grid{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .hero-stats{gap:1rem}
+  .hero-stats .st b{font-size:1.2rem}
+  .timeline li{grid-template-columns:44px 1fr;padding:.95rem}
+  .timeline .num{width:44px;height:44px;font-size:.95rem}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:.8rem;bottom:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="西瓜福利院福利 公益项目首页">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="kw">西瓜福利院福利</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">项目概况</a></li>
+        <li><a href="#pillars">关怀内容</a></li>
+        <li><a href="#stories">暖心日常</a></li>
+        <li><a href="#process">参与流程</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">爱心通道</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>2026 年度公益计划 · 持续开放</span>
+        <h1 id="heroTitle">让每个孩子，都能吃到一口<span class="hi">西瓜福利院福利</span>带来的甜</h1>
+        <p class="lead">
+          「西瓜福利院福利」是一项长期开展的儿童关怀公益行动。我们以新鲜水果补给为起点，把营养支持、课业陪伴、心理疏导与成长礼包串联起来，
+          让城市里需要帮助的孩子在被照顾、被理解、被看见的环境中长大。项目依托本地志愿者网络与爱心商户，按月配送、按季回访、按年复盘。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">成为志愿者</a>
+          <a class="btn btn-ghost" href="#stories">看看他们的日常</a>
+        </div>
+        <div class="hero-stats">
+          <div class="st"><b>1,860+</b><span>年度配送水果份数</span></div>
+          <div class="st"><b>240位</b><span>长期注册志愿者</span></div>
+          <div class="st"><b>12个</b><span>社区合作站点</span></div>
+          <div class="st"><b>98.6%</b><span>物资送达准确率</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+             alt="西瓜福利院福利公益活动中的志愿者正在为孩子们分发新鲜西瓜" loading="lazy" width="900" height="675">
+        <figcaption class="cap"><strong>每周三上午</strong>，志愿者在站点完成分装与核对，新鲜水果当日送达。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Our Story</span>
+        <h2 id="introTitle">西瓜福利院福利，从一块水果开始的长期陪伴</h2>
+        <p>
+          「西瓜福利院福利」最初只是一间小院里的一张长桌：几位年轻人把水果切开，分给放学后无人接送的孩子。后来桌子越摆越长，
+          参与的商户、老师和家长也越来越多，于是有了现在的常态机制。我们坚持三件事——物资要新鲜、探访要持续、账目要公开。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🍉</div>
+          <h3>营养补给的第一口</h3>
+          <p>西瓜福利院福利计划以当季水果为核心，配合牛奶、坚果与谷物，覆盖孩子一周三次的加餐需求。所有批次均可溯源，冷链与常温分区配送。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📚</div>
+          <h3>放学后的安心时段</h3>
+          <p>站点配备自习角与图书角，志愿者轮流值班，辅导作业、组织阅读和手工活动，让西瓜福利院福利不止于食物，更是稳定的陪伴。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>透明可查的账与物</h3>
+          <p>每一次西瓜福利院福利物资流转都会留下批次编号、签收记录与现场影像，季度汇总在官网公示，捐赠人可凭编号查询去向。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌱</div>
+          <h3>社区共建的入口</h3>
+          <p>周边商户可用水果、包装、运力等方式加入西瓜福利院福利网络，小店也能参与。我们为合作方提供物料与统一的活动牌面支持。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🩺</div>
+          <h3>健康与心理双重关注</h3>
+          <p>合作医疗机构定期开展口腔与体测筛查，心理志愿团队以小组形式开展情绪表达课程，帮助孩子建立自我认同与安全边界。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎂</div>
+          <h3>被记住的小日子</h3>
+          <p>生日会、毕业季、开学礼，西瓜福利院福利把节日做成重要的仪式感来源，一顶纸帽、一张手写卡片、一块蛋糕，都值得认真准备。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="pillars" aria-labelledby="pillarsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Service</span>
+        <h2 id="pillarsTitle">西瓜福利院福利包含哪些具体关怀</h2>
+        <p>我们把资源集中在四条主线：吃得新鲜、学得安心、身心被照顾、成长有记录。每一条主线下都有固定的执行标准与志愿者岗位。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70"
+             alt="西瓜福利院福利站点里志愿者陪伴孩子阅读与做手工的场景" loading="lazy" width="900" height="720">
+        <div class="txt">
+          <h2>在一个站点里，孩子能得到的完整支持</h2>
+          <p>西瓜福利院福利站点不是临时的物资发放点，而是一个每周固定开放的空间。孩子进门先签到，随后进入加餐、自习、兴趣活动三个环节，全程有志愿者在岗，结束时由家长或监护人接回。</p>
+          <ul>
+            <li>加餐环节提供当季水果与乳制品，优先选择易清洗、易分食的品类。</li>
+            <li>自习环节按年级分组，重点处理当天作业里的具体卡点，不做额外加练。</li>
+            <li>兴趣活动每月轮换主题，包含手工编织、音乐律动、简易科学实验。</li>
+            <li>心理小组每周一次，以绘画和桌面游戏为主，不强制发言。</li>
+            <li>成长档案记录身高体重、阅读量与活动参与度，每季度与监护人沟通一次。</li>
+          </ul>
+          <p style="margin-top:1rem">
+            我们也鼓励家长参与站点的开放日。很多时候，孩子需要的并非更多物资，而是一位能安静听完整段话的大人。西瓜福利院福利希望把这份耐心留在站点里。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Moments</span>
+        <h2 id="storiesTitle">暖心日常：西瓜福利院福利的现场记录</h2>
+        <p>挑选想看的主题，或在搜索框里输入关键词试试。每一条记录都来自站点的真实排期，也欢迎你为喜欢的内容点个赞、收藏备用。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="s-ico" aria-hidden="true">🔍</span>
+          <label class="sr-only" for="storySearch" style="position:absolute;left:-9999px">搜索暖心日常</label>
+          <input id="storySearch" type="search" placeholder="搜索：水果配送 / 自习角 / 生日会 / 探访" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按主题筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="food">水果补给</button>
+          <button class="chip" data-filter="study">课业陪伴</button>
+          <button class="chip" data-filter="care">身心关怀</button>
+          <button class="chip" data-filter="event">节日活动</button>
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite">共 6 条记录</p>
+
+      <div class="story-grid" id="storyGrid">
+        <article class="story" data-cat="food" data-keywords="水果 配送 冷链 西瓜 补给">
+          <div class="thumb">
+            <span class="tagline">水果补给</span>
+            <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=800&q=70"
+                 alt="西瓜福利院福利志愿者在清晨分装新鲜西瓜与水果箱" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <h3>清晨六点，第一批西瓜准时进站</h3>
+            <div class="meta"><span>12月1日</span><span>东岸站点</span></div>
+            <p>天还没亮透，冷链车停在巷口。志愿者按班级名称把西瓜编号，切开取样确认成熟度，再分批送到各楼层的加餐点，整个过程不到四十分钟。</p>
+            <div class="acts">
+              <button class="mini-btn like" data-count="128" aria-label="为这条记录点赞">👍 <span class="n">128</span></button>
+              <button class="mini-btn save" aria-label="收藏这条记录">☆ 收藏</button>
+              <button class="mini-btn copy" aria-label="复制这条记录的链接">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="study" data-keywords="自习 作业 辅导 阅读角 陪伴">
+          <div class="thumb">
+            <span class="tagline">课业陪伴</span>
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=70"
+                 alt="西瓜福利院福利自习角里志愿者为孩子讲解作业难题" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <h3>自习角里的一小时，解决三道题</h3>
+            <div class="meta"><span>11月27日</span><span>北里站点</span></div>
+            <p>四年级的天宇卡在分数除法上，志愿者没有直接给答案，而是拿来两片西瓜做切分演示。半小时后他把三道同类题目独立做完，还主动讲给同桌听。</p>
+            <div class="acts">
+              <button class="mini-btn like" data-count="96" aria-label="为这条记录点赞">👍 <span class="n">96</span></button>
+              <button class="mini-btn save" aria-label="收藏这条记录">☆ 收藏</button>
+              <button class="mini-btn copy" aria-label="复制这条记录的链接">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="care" data-keywords="体检 心理 筛查 情绪 健康">
+          <div class="thumb">
+            <span class="tagline">身心关怀</span>
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=70"
+                 alt="西瓜福利院福利合作医疗团队为孩子们做口腔检查与体测" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <h3>季度体测与口腔筛查如约而至</h3>
+            <div class="meta"><span>11月20日</span><span>合作诊所</span></div>
+            <p>六位医护人员带来便携设备，为站点孩子做身高体重、视力与口腔检查。结果显示两名孩子需要补牙，已安排在下周统一就诊并跟进随访。</p>
+            <div class="acts">
+              <button class="mini-btn like" data-count="154" aria-label="为这条记录点赞">👍 <span class="n">154</span></button>
+              <button class="mini-btn save" aria-label="收藏这条记录">☆ 收藏</button>
+              <button class="mini-btn copy" aria-label="复制这条记录的链接">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="event" data-keywords="生日会 蛋糕 仪式感 卡片">
+          <div class="thumb">
+            <span class="tagline">节日活动</span>
+            <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=800&q=70"
+                 alt="西瓜福利院福利生日会上孩子们围着蛋糕许愿的场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <h3>十一月生日会：七张小卡片与一只蛋糕</h3>
+            <div class="meta"><span>11月15日</span><span>中心站点</span></div>
+            <p>志愿者提前一周收集孩子们的愿望，写在不同颜色的卡片上挂在墙边。吹蜡烛时大家轮流念出愿望，最响亮的一句是「想和妈妈一起去海边」。</p>
+            <div class="acts">
+              <button class="mini-btn like" data-count="203" aria-label="为这条记录点赞">👍 <span class="n">203</span></button>
+              <button class="mini-btn save" aria-label="收藏这条记录">☆ 收藏</button>
+              <button class="mini-btn copy" aria-label="复制这条记录的链接">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="food" data-keywords="商户 捐赠 合作 果切 供应链">
+          <div class="thumb">
+            <span class="tagline">水果补给</span>
+            <img src="https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7?auto=format&fit=crop&w=800&q=70"
+                 alt="西瓜福利院福利合作水果店老板正在打包捐赠的果切盒" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <h3>巷口水果店成为第三座爱心补给站</h3>
+            <div class="meta"><span>11月9日</span><span>社区商户</span></div>
+            <p>老板把每天卖相不佳但品质完好的水果单独装盒，贴上批次标签后交给志愿者。他说这笔账算得清：不浪费，还能让孩子们天天吃到新鲜的。</p>
+            <div class="acts">
+              <button class="mini-btn like" data-count="87" aria-label="为这条记录点赞">👍 <span class="n">87</span></button>
+              <button class="mini-btn save" aria-label="收藏这条记录">☆ 收藏</button>
+              <button class="mini-btn copy" aria-label="复制这条记录的链接">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="study" data-keywords="阅读 图书角 绘本 讲故事">
+          <div class="thumb">
+            <span class="tagline">课业陪伴</span>
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70"
+                 alt="西瓜福利院福利图书角里志愿者给孩子读绘本" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <h3>图书角更新了 120 本绘本</h3>
+            <div class="meta"><span>11月3日</span><span>所有站点</span></div>
+            <p>这批书由本地书店与读者共同捐赠，按年龄分架摆放，低龄区加了防撕封面。周五晚间的共读时间从半小时延长到四十五分钟，孩子们自己轮值当小管理员。</p>
+            <div class="acts">
+              <button class="mini-btn like" data-count="112" aria-label="为这条记录点赞">👍 <span class="n">112</span></button>
+              <button class="mini-btn save" aria-label="收藏这条记录">☆ 收藏</button>
+              <button class="mini-btn copy" aria-label="复制这条记录的链接">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How it works</span>
+        <h2 id="processTitle">从报名到上岗，西瓜福利院福利的四步流程</h2>
+        <p>无论你想捐一份水果、挤出两小时值班，还是提供一间闲置空间，都可以沿着同一条通道进入。审核不复杂，但每个环节都有人对接。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="num">01</span>
+          <div>
+            <h3>提交意向，说明你能提供什么</h3>
+            <p>填写简单的参与表单，勾选时间、技能与可提供的资源。我们会在三个工作日内回电确认，并告知最近的活动排期。不设硬性门槛，也不需要专业背景。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <div>
+            <h3>参加一次线下说明会</h3>
+            <p>说明会约一小时，内容包括站点的作息安排、儿童沟通的基本边界、物资签收与记录方法。结束后可现场选择固定值班时段或机动支援岗。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <div>
+            <h3>与站点结对，开始参与服务</h3>
+            <p>新人先跟班两次，由资深志愿者带领完成签到、分餐与整理。确定熟悉流程后即可独立值班，遇到突发状况有当日联络人随时响应。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <div>
+            <h3>留下记录，参与季度复盘</h3>
+            <p>每次服务后提交简短记录，包括到场人数、物资余量和孩子的情况反馈。季度复盘会邀请志愿者、监护人与合作商户共同讨论下一阶段的调整。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Q &amp; A</span>
+        <h2 id="faqTitle">关于西瓜福利院福利的常见疑问</h2>
+        <p>点击问题即可展开答案。如果这里没有覆盖到你的情况，欢迎通过页面底部的方式联系我们。</p>
+      </div>
+      <div class="faq">
+        <details class="q" open>
+          <summary>「西瓜福利院福利」这个名字有什么特别的含义？</summary>
+          <div class="a">西瓜是孩子们最熟悉也最容易分享的水果，切成块、端上桌、一起分着吃，这个过程本身就是被照顾的体验。我们把「福利」理解为持续的日常关怀，而不是一次性的给予，因此项目以西瓜作为象征，强调稳定、清甜、随手可分。</div>
+        </details>
+        <details class="q">
+          <summary>不捐钱，只提供时间或物资可以吗？</summary>
+          <div class="a">完全可以。我们需要的东西很多样：水果与乳制品、包装盒与保鲜袋、文具绘本、车辆运力、医疗志愿服务、空间借用，以及最基础的值班时间。物资会登记批次并公示去向，时间则记录在志愿者档案中，用于排班与致谢。</div>
+        </details>
+        <details class="q">
+          <summary>志愿者需要具备哪些条件？</summary>
+          <div class="a">年满十八岁、能保证每月至少两次到场、有耐心并愿意遵守儿童保护的基本规范即可。不要求教育背景，也不需要相关证书。若你希望在活动策划、影像记录、翻译或设计方面出力，同样可以在报名表里说明。</div>
+        </details>
+        <details class="q">
+          <summary>参与过程会拍摄孩子的影像吗？</summary>
+          <div class="a">仅在监护人书面同意的前提下，由指定志愿者拍摄，且以背影、手部、集体活动等不暴露个人信息的画面为主。涉及正面肖像的内容不用于公开传播。这一条被写进站点的执行守则，每位志愿者上岗前都会确认。</div>
+        </details>
+        <details class="q">
+          <summary>捐赠的水果如何保证新鲜并按时送达？</summary>
+          <div class="a">站点按周制定配送计划，合作商户提前一天备货，当天上午完成分装与签收核对。每批物资都有编号、来源与数量记录，生鲜类要求二十四小时内食用完毕，剩余则按规范处理并说明原因。</div>
+        </details>
+        <details class="q">
+          <summary>如果我想组织一次小规模的集体探访，该怎么安排？</summary>
+          <div class="a">建议提前十天联系我们，说明人数、时间与希望参与的内容。我们会安排站点接待、物资准备与流程讲解，并控制单次探访人数，避免打扰孩子的日常节奏。团队探访以陪伴和协助为主，不安排单独接触环节。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Join us</span>
+        <h2 id="joinTitle">留下你的信息，加入西瓜福利院福利</h2>
+        <p>填写后我们会在三个工作日内与你联系。你的信息仅用于项目对接，不会提供给第三方。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="panel">
+          <h3>参与意向登记</h3>
+          <form id="joinForm" novalidate>
+            <div class="form-row">
+              <label for="fname">称呼</label>
+              <input id="fname" name="name" type="text" placeholder="例如：林先生 / 小周同学" required>
+            </div>
+            <div class="form-row">
+              <label for="fcontact">联系方式</label>
+              <input id="fcontact" name="contact" type="text" placeholder="手机号或邮箱" required>
+            </div>
+            <div class="form-row">
+              <label for="frole">希望参与的方式</label>
+              <select id="frole" name="role">
+                <option value="volunteer">站点值班陪伴</option>
+                <option value="food">水果与物资捐赠</option>
+                <option value="skill">技能支持（设计 / 影像 / 医疗）</option>
+                <option value="space">提供场地或运力</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="fnote">想补充说明（选填）</label>
+              <textarea id="fnote" name="note" placeholder="方便的时间、可提供的资源，或任何想告诉我们的信息"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交意向</button>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="panel">
+          <h3>站点与联系通道</h3>
+          <ul class="info-list">
+            <li><span class="dot" aria-hidden="true"></span><span><strong>中心站点</strong>：城南片区 · 每周二、周四 15:00–18:00 开放</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>北里站点</strong>：北里社区 · 每周一、周三、周五 15:30–18:30 开放</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>东岸站点</strong>：东岸小院 · 每周三、周六 上午开放</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>咨询电话</strong>：400-000-0000（工作日 9:00–18:00）</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>联系邮箱</strong>：hello@xiguafuwuyuan.org</span></li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-3)">
+            季度物资流转清单于每季度末在官网公示，捐赠人可凭批次编号查询签收记录与现场影像。我们保留所有签收单据备查。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>西瓜福利院福利</h4>
+        <p>一项以水果补给为起点的长期儿童关怀公益行动，关注营养、陪伴、身心健康与成长记录，让每一份善意都落在具体而持续的行动里。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">项目概况</a></li>
+          <li><a href="#pillars">关怀内容</a></li>
+          <li><a href="#stories">暖心日常</a></li>
+          <li><a href="#process">参与流程</a></li>
+          <li><a href="#join">爱心通道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">志愿者报名</a></li>
+          <li><a href="#join">物资捐赠登记</a></li>
+          <li><a href="#faq">志愿者守则说明</a></li>
+          <li><a href="#join">季度物资公示</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 西瓜福利院福利公益项目 · 内容用于公益宣传与信息展示</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "西瓜福利院福利公益项目",
+  "alternateName": "西瓜福利院福利",
+  "url": "https://example.org/",
+  "description": "西瓜福利院福利公益项目，聚焦困境儿童的营养补给、课业陪伴与身心关怀，长期开放志愿者招募与爱心捐赠通道。",
+  "foundingDate": "2019-05-18",
+  "areaServed": "中国",
+  "email": "hello@xiguafuwuyuan.org",
+  "telephone": "400-000-0000",
+  "sameAs": ["https://example.org/"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "公益咨询",
+    "telephone": "400-000-0000",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "西瓜福利院福利",
+  "url": "https://example.org/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.org/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- 滚动高亮导航 ---------- */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 卡片筛选与搜索 ---------- */
+  var grid = document.getElementById('storyGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.story'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('storySearch');
+  var resultTip = document.getElementById('resultTip');
+  var emptyBox = null;
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catMatch = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwMatch = !kw || text.indexOf(kw) !== -1;
+      var ok = catMatch && kwMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultTip.textContent = shown ? '共 ' + shown + ' 条记录' : '没有找到匹配的记录，试试其他关键词';
+    if(!shown){
+      if(!emptyBox){
+        emptyBox = document.createElement('div');
+        emptyBox.className = 'empty-state';
+        emptyBox.textContent = '换个关键词或主题试试看，例如「水果」「自习」「生日会」。';
+        grid.appendChild(emptyBox);
+      }
+    } else if(emptyBox){
+      emptyBox.remove();
+      emptyBox = null;
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var n = btn.querySelector('.n');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      n.textContent = liked ? base + 1 : base;
+      btn.style.transform = 'scale(1.12)';
+      setTimeout(function(){ btn.style.transform = ''; }, 180);
+      if(liked) showToast('已为这条记录点赞');
+      return;
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在个人列表查看' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var card = btn.closest('.story');
+      var title = card.querySelector('h3').textContent;
+      var url = location.origin + location.pathname + '#stories-' + (cards.indexOf(card) + 1);
+      var done = function(){ showToast('链接已复制：' + title); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动保存地址'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动保存地址'); }
+        ta.remove();
+      }
+      return;
+    }
+  });
+
+  /* ---------- 报名表单 ---------- */
+  var form = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname').value.trim();
+    var contact = document.getElementById('fcontact').value.trim();
+    if(!name || !contact){
+      formMsg.style.color = '#b8371a';
+      formMsg.textContent = '请先填写称呼与联系方式，便于我们与你对接。';
+      return;
+    }
+    formMsg.style.color = '';
+    formMsg.textContent = '已收到你的意向，我们会在三个工作日内通过你留下的方式联系。';
+    showToast('登记成功，感谢你的加入');
+    form.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
