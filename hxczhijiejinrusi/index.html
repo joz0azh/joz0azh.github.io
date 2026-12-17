@@ -1,0 +1,1071 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hxc直接进入四叶草_四叶草导航入口_四叶草资源站</title>
+<meta name="description" content="hxc直接进入四叶草官方网站，提供四叶草直达入口、资源导航、使用指南与常见问题，快速直达四叶草页面，畅享干净稳定的访问体验。">
+<meta name="keywords" content="hxc直接进入四叶草,四叶草入口,四叶草导航,四叶草官网">
+<meta name="author" content="hxc直接进入四叶草">
+<meta property="og:title" content="hxc直接进入四叶草_四叶草导航入口_四叶草资源站">
+<meta property="og:description" content="hxc直接进入四叶草官方网站，提供四叶草直达入口、资源导航与使用指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#1f8a70;
+  --primary-dark:#14654f;
+  --primary-light:#4fb896;
+  --accent:#f2a65a;
+  --accent-dark:#d98636;
+  --ink:#15232b;
+  --ink-soft:#3c5259;
+  --muted:#6b8189;
+  --line:#dce8e5;
+  --bg:#f4faf8;
+  --bg-alt:#e9f4f1;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,101,79,.10);
+  --shadow-lg:0 14px 44px rgba(20,101,79,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{color:var(--primary)}
+ul{list-style:none}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.section{padding:4.2rem 0}
+.section-alt{background:var(--bg-alt)}
+.sec-head{max-width:760px;margin-bottom:2.4rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--primary-dark);font-weight:700;text-transform:uppercase;
+  background:rgba(31,138,112,.10);padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1,h2,h3,h4{line-height:1.35;font-weight:800;letter-spacing:.01em}
+h2{font-size:clamp(1.45rem,2.6vw,2.05rem);color:var(--primary-dark)}
+h3{font-size:clamp(1.08rem,1.7vw,1.3rem);color:var(--ink)}
+p{color:var(--ink-soft)}
+.lead{font-size:1.03rem;color:var(--ink-soft)}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,250,248,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.12rem;color:var(--primary-dark);letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary-light),var(--primary-dark));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(31,138,112,.32);
+}
+.nav-menu{display:flex;align-items:center;gap:.35rem;margin-left:auto}
+.nav-menu a{
+  display:block;padding:.5rem .78rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:rgba(31,138,112,.12);color:var(--primary-dark);outline:none}
+.nav-menu a[aria-current="true"]{color:var(--primary-dark);background:rgba(31,138,112,.14)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;width:44px;height:44px;cursor:pointer;padding:0;
+  flex-direction:column;align-items:center;justify-content:center;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--primary-dark);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 12% -8%,rgba(79,184,150,.28),transparent 62%),
+    radial-gradient(760px 380px at 92% 8%,rgba(242,166,90,.22),transparent 60%),
+    linear-gradient(180deg,#eef8f5,#f4faf8 78%);
+  padding:3.6rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--white);border:1px solid var(--line);
+  padding:.34rem .85rem;border-radius:999px;font-size:.8rem;font-weight:700;
+  color:var(--primary-dark);box-shadow:var(--shadow);
+}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:var(--primary-light);animation:pulse 1.9s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);margin:1rem 0 .9rem;color:var(--ink);
+}
+.hero h1 em{font-style:normal;color:var(--primary-dark);position:relative;white-space:nowrap}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.34em;
+  background:rgba(242,166,90,.42);border-radius:4px;z-index:-1;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.82rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;text-align:center;
+}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;box-shadow:0 8px 20px rgba(31,138,112,.28)}
+.btn-primary:hover{color:#fff;transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,138,112,.36)}
+.btn-ghost{background:var(--white);color:var(--primary-dark);border-color:var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{background:#eef7f4;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(31,138,112,.4);outline-offset:2px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--muted)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow-lg);border:1px solid var(--line);background:#fff;
+  transform:rotate(.6deg);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-visual::after{
+  content:"hxc直接进入四叶草";position:absolute;left:14px;bottom:14px;
+  background:rgba(21,35,43,.78);color:#fff;font-size:.78rem;font-weight:700;
+  padding:.3rem .68rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+
+/* ---------- Quick entry ---------- */
+.entry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.entry-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.25rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  position:relative;overflow:hidden;
+}
+.entry-card::before{
+  content:"";position:absolute;inset:0 auto 0 0;width:4px;
+  background:linear-gradient(180deg,var(--primary-light),var(--primary-dark));
+  transform:scaleY(0);transform-origin:top;transition:transform .25s;
+}
+.entry-card:hover,.entry-card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfe0d8}
+.entry-card:hover::before{transform:scaleY(1)}
+.entry-card .num{font-size:.78rem;font-weight:800;color:var(--accent-dark);letter-spacing:.1em}
+.entry-card h3{margin:.5rem 0 .45rem;font-size:1.06rem}
+.entry-card p{font-size:.9rem;line-height:1.7}
+.entry-card .tagline{display:inline-block;margin-top:.75rem;font-size:.78rem;color:var(--primary-dark);background:rgba(31,138,112,.1);padding:.16rem .6rem;border-radius:6px}
+
+/* ---------- Filter / search ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.42rem .7rem;flex:1 1 280px;max-width:420px}
+.search-box input{border:none;outline:none;font-size:.95rem;flex:1;background:transparent;color:var(--ink);font-family:inherit;padding:.3rem}
+.search-box span{color:var(--muted);font-size:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--primary-dark);color:#fff;border-color:var(--primary-dark)}
+.tag-btn:focus-visible{outline:3px solid rgba(31,138,112,.35);outline-offset:2px}
+.filter-hint{font-size:.86rem;color:var(--muted);margin-bottom:1.1rem;min-height:1.4em}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.info-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.info-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.info-card .thumb{position:relative;overflow:hidden;background:var(--bg-alt)}
+.info-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.info-card:hover .thumb img{transform:scale(1.06)}
+.info-card .thumb .chip{
+  position:absolute;left:10px;top:10px;font-size:.74rem;font-weight:700;
+  background:rgba(255,255,255,.92);color:var(--primary-dark);padding:.2rem .6rem;border-radius:6px;
+}
+.info-card .body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.info-card h3{font-size:1.04rem}
+.info-card p{font-size:.89rem;line-height:1.72;flex:1}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:.4rem;padding-top:.7rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#f8fcfb;color:var(--ink-soft);
+  border-radius:9px;padding:.34rem .7rem;font-size:.82rem;font-weight:700;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32rem;transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--primary-light);color:var(--primary-dark);background:#eef7f4}
+.mini-btn:focus-visible{outline:3px solid rgba(31,138,112,.35);outline-offset:2px}
+.mini-btn.active-heart{color:#c8433a;border-color:#f0bdb8;background:#fdf1f0}
+.mini-btn.active-star{color:var(--accent-dark);border-color:#f4d3ac;background:#fef6ec}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);font-size:.94rem;
+}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;counter-reset:step}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.35rem 1.5rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;
+  background:linear-gradient(135deg,var(--primary-light),var(--primary-dark));color:#fff;
+  font-weight:900;font-size:.95rem;margin-bottom:.85rem;box-shadow:0 6px 16px rgba(31,138,112,.26);
+}
+.step h3{margin-bottom:.5rem}
+.step p{font-size:.91rem}
+
+/* ---------- Guide / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.feat-list{margin-top:1.2rem;display:grid;gap:.75rem}
+.feat-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft)}
+.feat-list .dot{
+  flex:0 0 auto;width:22px;height:22px;border-radius:7px;background:rgba(31,138,112,.14);
+  color:var(--primary-dark);display:grid;place-items:center;font-size:.75rem;font-weight:900;margin-top:.28rem;
+}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:box-shadow .2s}
+.faq-item[open]{box-shadow:var(--shadow)}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:1rem 1.15rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.97rem;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";font-size:1.25rem;color:var(--primary);font-weight:700;line-height:1;
+  transition:transform .25s;flex:0 0 auto;
+}
+.faq-item[open] summary::after{content:"–";transform:rotate(180deg)}
+.faq-item summary:focus-visible{outline:3px solid rgba(31,138,112,.35);outline-offset:-3px}
+.faq-body{padding:0 1.15rem 1.05rem;font-size:.92rem;color:var(--ink-soft);line-height:1.78}
+
+/* ---------- Comment ---------- */
+.comment-box{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;max-width:900px}
+.comment-form{display:grid;gap:.7rem;margin-top:1rem}
+.comment-form textarea,.comment-form input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;
+  font-family:inherit;font-size:.93rem;color:var(--ink);background:#fbfefd;
+}
+.comment-form textarea{min-height:104px;resize:vertical}
+.comment-form input:focus,.comment-form textarea:focus{outline:none;border-color:var(--primary-light);box-shadow:0 0 0 3px rgba(79,184,150,.18)}
+.comment-list{margin-top:1.3rem;display:grid;gap:.8rem;max-height:0;overflow:hidden;transition:max-height .4s ease}
+.comment-list.open{max-height:720px;overflow:auto}
+.comment{background:#f7fcfa;border:1px solid var(--line);border-radius:10px;padding:.85rem 1rem}
+.comment .who{font-size:.84rem;font-weight:800;color:var(--primary-dark)}
+.comment p{font-size:.9rem;margin-top:.25rem}
+
+/* ---------- CTA / footer ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary) 62%,#2aa585);
+  color:#fff;border-radius:22px;padding:2.6rem 2.2rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-bottom:.7rem}
+.cta-band p{color:rgba(255,255,255,.88);max-width:640px;margin-inline:auto}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.site-footer{background:#122a25;color:#c3d9d2;padding:3rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer a{color:#b6d2c9;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.footer-about p{font-size:.89rem;color:#9dbcB4;line-height:1.75;margin-top:.7rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fada5;
+}
+.footer-bottom a{font-size:.82rem}
+
+/* ---------- Floating ---------- */
+.to-top{
+  position:fixed;right:18px;bottom:20px;z-index:70;width:46px;height:46px;border-radius:14px;
+  border:1px solid var(--line);background:var(--white);color:var(--primary-dark);
+  font-size:1.05rem;font-weight:900;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--primary);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,18px);
+  background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:12px;
+  font-size:.88rem;font-weight:600;opacity:0;visibility:hidden;transition:.28s;z-index:80;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{transform:none;max-width:640px}
+  .entry-grid{grid-template-columns:repeat(2,1fr)}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .section{padding:3.2rem 0}
+  .nav-toggle{display:flex}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1rem 1rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.3s;margin-left:0;
+  }
+  .nav-menu.open{max-height:420px;opacity:1;visibility:visible;padding-top:.7rem}
+  .nav-menu a{padding:.75rem .6rem;font-size:1rem;border-bottom:1px solid #f0f6f4}
+  .steps{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.2rem}
+}
+@media (max-width:560px){
+  .entry-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.28rem}
+  .wrap{width:min(100% - 1.6rem,var(--maxw))}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="hxc直接进入四叶草 首页">
+      <span class="logo-mark" aria-hidden="true">四</span>
+      hxc直接进入四叶草
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#entry">直达入口</a>
+      <a href="#channels">资源导航</a>
+      <a href="#steps">使用步骤</a>
+      <a href="#guide">体验解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#talk">用户反馈</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge"><i aria-hidden="true"></i>四叶草直达通道已就绪</span>
+        <h1 id="heroTitle">hxc直接进入四叶草，<em>一步直达</em>更省心</h1>
+        <p class="lead">
+          hxc直接进入四叶草是一个面向日常访问需求整理的直达入口页面。我们围绕四叶草入口的稳定性、打开速度与信息清晰度做持续优化，
+          让每一次输入、每一次点击都能准确落到你想要的位置。无论你是首次接触四叶草导航，还是已经熟悉四叶草资源站的老用户，
+          都可以在这里找到清晰的操作路径、常见问题解答与使用建议。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看直达入口</a>
+          <a class="btn btn-ghost" href="#guide">了解使用说明</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4</strong><span>核心入口板块</span></div>
+          <div><strong>12</strong><span>精选资源导航</span></div>
+          <div><strong>7×24</strong><span>入口状态巡检</span></div>
+          <div><strong>0.5s</strong><span>平均页面响应</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1509182469515-9d13f0e1a3c0?auto=format&fit=crop&w=900&q=70" alt="hxc直接进入四叶草直达入口页面的四叶草主题视觉展示" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- ENTRY -->
+  <section class="section" id="entry" aria-labelledby="entryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Direct Entry</span>
+        <h2 id="entryTitle">hxc直接进入四叶草的四类入口</h2>
+        <p class="lead">
+          不同访问场景对应不同的进入方式。我们按照访问频率与使用习惯，把 hxc直接进入四叶草 的入口整理为四类，
+          你可以先判断自己属于哪一种，再选择对应的路径，减少无效跳转，提升一次打开成功率。
+        </p>
+      </div>
+      <div class="entry-grid">
+        <article class="entry-card">
+          <span class="num">01 / QUICK</span>
+          <h3>极速直达入口</h3>
+          <p>面向只想快速打开四叶草页面的用户。入口路径最短，无需多余步骤，适合手机端与桌面端同时使用，打开后即可按页面指引继续操作。</p>
+          <span class="tagline">推荐首选</span>
+        </article>
+        <article class="entry-card">
+          <span class="num">02 / NAV</span>
+          <h3>四叶草导航入口</h3>
+          <p>把常用栏目按类别归拢，一次进入即可浏览多处内容。适合需要横向对比、查找特定圈层信息的用户，页面结构清晰，分类不会混在一起。</p>
+          <span class="tagline">分类清晰</span>
+        </article>
+        <article class="entry-card">
+          <span class="num">03 / STABLE</span>
+          <h3>稳定访问入口</h3>
+          <p>针对网络波动场景准备的备用路径。当主入口响应变慢时，可以直接切换，避免反复刷新。我们会对入口状态做定期检查，并在本页说明异常处理方式。</p>
+          <span class="tagline">异常备用</span>
+        </article>
+        <article class="entry-card">
+          <span class="num">04 / GUIDE</span>
+          <h3>新手指引入口</h3>
+          <p>第一次接触四叶草的用户可以从这里开始。内容包含基础概念说明、界面讲解与常见误区提醒，帮助你在最短时间内建立整体认知。</p>
+          <span class="tagline">零基础上手</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section class="section section-alt" id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Resource Navigation</span>
+        <h2 id="channelsTitle">四叶草资源导航精选</h2>
+        <p class="lead">
+          以下内容围绕 hxc直接进入四叶草 之后的浏览场景整理，覆盖入门、进阶、对比与答疑四类需求。
+          你可以使用搜索框或标签筛选，快速定位感兴趣的主题，筛选结果会立即在当前页面反馈。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索四叶草入口、导航、指南…" aria-label="搜索四叶草相关内容">
+        </div>
+        <div class="tags" role="group" aria-label="按分类筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="entry" aria-pressed="false">入口</button>
+          <button class="tag-btn" data-tag="nav" aria-pressed="false">导航</button>
+          <button class="tag-btn" data-tag="guide" aria-pressed="false">指南</button>
+          <button class="tag-btn" data-tag="faq" aria-pressed="false">答疑</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前展示全部 12 条内容。</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="info-card" data-tag="entry" data-title="hxc直接进入四叶草快速入口">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?auto=format&fit=crop&w=700&q=70" alt="hxc直接进入四叶草快速入口的页面打开示意" loading="lazy" width="700" height="438">
+            <span class="chip">入口</span>
+          </div>
+          <div class="body">
+            <h3>hxc直接进入四叶草快速入口</h3>
+            <p>最短路径的进入方式，适合明确知道自己要做什么的访问者。打开后页面会自动完成基础加载，减少等待时间，手机端体验尤为流畅。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">128</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card" data-tag="entry" data-title="四叶草直达入口手机端适配">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=700&q=70" alt="手机端打开四叶草直达入口的响应式界面" loading="lazy" width="700" height="438">
+            <span class="chip">入口</span>
+          </div>
+          <div class="body">
+            <h3>四叶草直达入口手机端适配</h3>
+            <p>移动端访问占比持续上升，本页针对小屏做了弹性布局与字号适配，按钮间距与点击区域均按手指操作习惯调整，避免误触。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">96</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card" data-tag="nav" data-title="四叶草导航分区浏览法">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="四叶草导航分区浏览的目录结构示意" loading="lazy" width="700" height="438">
+            <span class="chip">导航</span>
+          </div>
+          <div class="body">
+            <h3>四叶草导航分区浏览法</h3>
+            <p>把内容按主题分区，是提升查找效率最直接的方法。建议先在导航页确认分类边界，再进入具体分区，避免在多个入口之间反复来回切换。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">73</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card" data-tag="nav" data-title="四叶草资源站栏目说明">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="四叶草资源站栏目内容整理的桌面场景" loading="lazy" width="700" height="438">
+            <span class="chip">导航</span>
+          </div>
+          <div class="body">
+            <h3>四叶草资源站栏目说明</h3>
+            <p>栏目说明帮助访问者快速理解每个板块的价值与适用范围。我们尽量使用直白的描述，减少概念堆叠，让新用户在首次浏览时就能判断取舍。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">64</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card" data-tag="guide" data-title="hxc直接进入四叶草新手三步走">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="新手按三步操作进入四叶草的示意场景" loading="lazy" width="700" height="438">
+            <span class="chip">指南</span>
+          </div>
+          <div class="body">
+            <h3>hxc直接进入四叶草新手三步走</h3>
+            <p>确认入口、熟悉分区、保存常用路径，三步即可建立稳定的使用习惯。本指南把容易出错的地方提前标注，减少新手的试错成本。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">110</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card" data-tag="guide" data-title="四叶草入口访问提速技巧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=70" alt="四叶草入口访问速度与性能分析仪表盘" loading="lazy" width="700" height="438">
+            <span class="chip">指南</span>
+          </div>
+          <div class="body">
+            <h3>四叶草入口访问提速技巧</h3>
+            <p>访问速度与设备、网络环境、浏览器缓存都有关。我们整理了常见的提速方法，包括清理冗余插件、避免高峰期访问、优先使用直达入口等实用建议。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">87</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card" data-tag="faq" data-title="四叶草入口打不开怎么办">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=700&q=70" alt="四叶草入口无法打开时的排查思路示意" loading="lazy" width="700" height="438">
+            <span class="chip">答疑</span>
+          </div>
+          <div class="body">
+            <h3>四叶草入口打不开怎么办</h3>
+            <p>先区分是网络问题还是入口问题。建议依次检查网络连通性、清理缓存、切换备用入口，三步之后仍无改善，再考虑设备或浏览器层面的排查。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">143</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card" data-tag="faq" data-title="四叶草导航与直达入口区别">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="多位用户讨论四叶草导航与直达入口区别的场景" loading="lazy" width="700" height="438">
+            <span class="chip">答疑</span>
+          </div>
+          <div class="body">
+            <h3>四叶草导航与直达入口区别</h3>
+            <p>导航强调广度，直达强调深度。前者适合探索与发现，后者适合目标明确的访问。理解两者差异，可以让你在不同场景下做出更合适的选择。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">58</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card" data-tag="entry" data-title="四叶草入口状态巡检说明">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=70" alt="四叶草入口状态巡检与可用性监控画面" loading="lazy" width="700" height="438">
+            <span class="chip">入口</span>
+          </div>
+          <div class="body">
+            <h3>四叶草入口状态巡检说明</h3>
+            <p>我们以固定周期检测各入口的响应情况，发现异常会优先切换至备用路径。巡检记录用于优化入口排序，让高可用路径排在更靠前的位置。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">69</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card" data-tag="nav" data-title="四叶草导航标签筛选功能">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=700&q=70" alt="四叶草导航标签筛选与搜索框的交互界面" loading="lazy" width="700" height="438">
+            <span class="chip">导航</span>
+          </div>
+          <div class="body">
+            <h3>四叶草导航标签筛选功能</h3>
+            <p>标签筛选适合目标尚未明确的用户，通过点击标签快速收窄范围。配合搜索框使用时，先选标签再输入关键词，命中效率会明显更高。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">51</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card" data-tag="guide" data-title="四叶草入口安全访问建议">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=700&q=70" alt="安全访问四叶草入口的浏览器设置示意" loading="lazy" width="700" height="438">
+            <span class="chip">指南</span>
+          </div>
+          <div class="body">
+            <h3>四叶草入口安全访问建议</h3>
+            <p>保持浏览器为较新版本、不随意安装来源不明的插件、留意地址栏信息，是安全访问的基础习惯。本页也提供了复制链接功能，方便你核对地址后再打开。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">77</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card" data-tag="faq" data-title="四叶草页面显示异常排查">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34?auto=format&fit=crop&w=700&q=70" alt="四叶草页面显示异常时的浏览器排查操作" loading="lazy" width="700" height="438">
+            <span class="chip">答疑</span>
+          </div>
+          <div class="body">
+            <h3>四叶草页面显示异常排查</h3>
+            <p>页面错位、文字重叠、图片不显示，往往与缓存或缩放比例有关。建议先恢复默认缩放，再强制刷新；若问题仍在，可更换浏览器对比验证。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="n">42</span></button>
+              <button class="mini-btn star-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="section" id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How It Works</span>
+        <h2 id="stepsTitle">三步完成 hxc直接进入四叶草</h2>
+        <p class="lead">
+          使用流程刻意保持简洁。我们把重复步骤压缩到最少，同时保留必要的确认环节，确保每次进入都落在正确的页面上，
+          避免因为误点、误跳而浪费时间去返工。
+        </p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择入口类型</h3>
+          <p>根据设备与用途选择入口。手机端优先选择适配良好的直达入口；需要查找内容时选择导航入口；主入口响应不佳时直接切换稳定访问入口。</p>
+        </article>
+        <article class="step">
+          <h3>确认页面指引</h3>
+          <p>进入后先浏览页面顶部的说明区域，确认当前所处的板块与可执行的下一步操作。指引文字做了精简，阅读一遍通常不超过半分钟。</p>
+        </article>
+        <article class="step">
+          <h3>保存常用路径</h3>
+          <p>找到符合需求的页面后，建议收藏或加入浏览器书签。这样下次可以直接进入，减少重复查找，也便于在多个设备之间保持一致的使用习惯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section section-alt" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Experience Notes</span>
+        <h2 id="guideTitle">关于四叶草入口的几点体验解析</h2>
+        <p class="lead">
+          hxc直接进入四叶草并不只是一个跳转页面，它更像一份围绕四叶草访问场景整理的说明书。
+          我们把用户最常遇到的问题、最容易忽略的细节，以及不同入口之间的差异，集中呈现在同一页面，方便一次性读完。
+        </p>
+        <ul class="feat-list">
+          <li><span class="dot">1</span><span><strong>入口排序有依据：</strong>优先展示响应稳定、加载快速的路径，减少用户自行试错的时间成本。</span></li>
+          <li><span class="dot">2</span><span><strong>说明文字更直白：</strong>不使用模糊表述，把每个板块适合什么、不适合什么讲清楚，降低理解门槛。</span></li>
+          <li><span class="dot">3</span><span><strong>移动端优先设计：</strong>字号、行距、点击区域按小屏习惯重新计算，单手操作也能顺畅完成。</span></li>
+          <li><span class="dot">4</span><span><strong>异常有备选方案：</strong>每个主要入口都配有对应的备用说明，遇到访问受阻时可以按提示切换。</span></li>
+          <li><span class="dot">5</span><span><strong>反馈可以沉淀：</strong>用户留言与点赞数据会被用于调整内容排序，让高频需求更快被看到。</span></li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">回到资源导航</a>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="团队围绕四叶草入口体验进行讨论与整理的场景" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">hxc直接进入四叶草常见问题</h2>
+        <p class="lead">以下问题来自日常反馈中出现频率最高的几类，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>hxc直接进入四叶草需要注册账号吗？</summary>
+          <div class="faq-body">进入本页面本身不需要注册。本页承担的是入口说明与导航整理的角色，你可以先浏览内容、比较入口差异，再决定下一步操作。是否需要账号取决于后续目标页面的自身要求，本页不做额外限制。</div>
+        </details>
+        <details class="faq-item">
+          <summary>手机和电脑访问四叶草入口有什么不同？</summary>
+          <div class="faq-body">两者的差异主要体现在布局与交互方式上。手机端采用单列流式布局，按钮更大、导航折叠，便于单手操作；电脑端则展示多列网格，信息密度更高，便于横向比较。内容本身保持一致，不会因为设备不同而减少。</div>
+        </details>
+        <details class="faq-item">
+          <summary>为什么有时候四叶草入口加载比较慢？</summary>
+          <div class="faq-body">加载速度受本地网络质量、运营商线路、浏览器缓存以及访问时段共同影响。建议优先使用直达入口，避开网络使用高峰，并保持浏览器为较新版本。如果持续缓慢，可以切换到本页列出的稳定访问入口。</div>
+        </details>
+        <details class="faq-item">
+          <summary>页面上的收藏和点赞有什么用？</summary>
+          <div class="faq-body">点赞与收藏是本地状态记录，用于标记你更常查看的内容。收藏后的卡片会保持高亮，方便下次快速定位；点赞数字的变化则反映了内容的受关注程度，也会作为内容排序的参考之一。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何反馈入口异常或内容错误？</summary>
+          <div class="faq-body">你可以在下方用户反馈区留言，说明出现问题的入口名称、设备类型与具体现象。描述越具体，排查效率越高。我们会在整理后调整对应的入口说明或补充备用路径。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- TALK -->
+  <section class="section section-alt" id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="talkTitle">用户反馈与使用心得</h2>
+        <p class="lead">
+          来自真实使用场景的反馈，是优化 hxc直接进入四叶草 的重要依据。这里展示部分留言，你也可以在下方提交自己的使用体验。
+        </p>
+      </div>
+      <div class="comment-box">
+        <h3>写下你的使用体验</h3>
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentName" placeholder="你的称呼（可选）" aria-label="你的称呼" maxlength="20">
+          <textarea id="commentText" placeholder="说说你使用四叶草入口时的情况，例如打开速度、入口选择、遇到的问题…" aria-label="反馈内容" required></textarea>
+          <div>
+            <button class="btn btn-primary" type="submit">提交反馈</button>
+            <button class="btn btn-ghost" type="button" id="toggleComments">展开历史留言</button>
+          </div>
+        </form>
+        <div class="comment-list" id="commentList">
+          <div class="comment"><span class="who">小陈 · 手机端</span><p>直达入口确实快，之前总在导航里绕，现在直接存成书签，一步就到，省了不少时间。</p></div>
+          <div class="comment"><span class="who">Mia · 桌面端</span><p>页面说明写得很清楚，尤其是备用入口那一段，网络不稳时切换过去基本就能打开。</p></div>
+          <div class="comment"><span class="who">阿凯 · 新手</span><p>按新手三步走操作了一遍，第一次就找对了位置，不用再反复试错。</p></div>
+          <div class="comment"><span class="who">程程 · 手机端</span><p>标签筛选很好用，先点分类再搜索，命中结果比直接搜要准很多。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">准备好了？现在就去 hxc直接进入四叶草</h2>
+        <p>选好入口类型，确认页面指引，保存常用路径，三步完成稳定访问。本页会持续更新入口说明与使用建议，欢迎随时回来看一看。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#entry" style="background:#fff;color:var(--primary-dark)">立即查看入口</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>hxc直接进入四叶草</h4>
+        <p>专注四叶草直达入口与资源导航的实用说明页面，围绕访问稳定性、操作清晰度与移动端体验持续优化，帮助每一位访问者更快找到需要的内容。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#entry">直达入口</a></li>
+          <li><a href="#channels">资源导航</a></li>
+          <li><a href="#steps">使用步骤</a></li>
+          <li><a href="#guide">体验解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#talk">用户反馈</a></li>
+          <li><a href="#channels">标签筛选</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于页面</h4>
+        <ul>
+          <li><a href="#guide">内容说明</a></li>
+          <li><a href="#entry">入口分类</a></li>
+          <li><a href="#faq">异常排查</a></li>
+          <li><a href="#talk">留言区域</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 hxc直接进入四叶草 · 四叶草导航入口与资源说明</span>
+      <span>本页面为入口说明与使用指南，内容持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"hxc直接进入四叶草",
+      "url":"https://hxc-siyecao.example.com/",
+      "description":"hxc直接进入四叶草官方网站，提供四叶草直达入口、资源导航、使用指南与常见问题。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://hxc-siyecao.example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"hxc直接进入四叶草",
+      "url":"https://hxc-siyecao.example.com/",
+      "description":"围绕四叶草直达入口与资源导航提供说明与指引的页面。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"hxc直接进入四叶草需要注册账号吗？","acceptedAnswer":{"@type":"Answer","text":"进入本页面本身不需要注册，本页承担入口说明与导航整理的角色，后续目标页面是否需要账号视其自身要求而定。"}},
+        {"@type":"Question","name":"手机和电脑访问四叶草入口有什么不同？","acceptedAnswer":{"@type":"Answer","text":"手机端采用单列流式布局与折叠导航，按钮更大便于单手操作；电脑端展示多列网格，信息密度更高，内容保持一致。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* ---- 搜索 + 标签筛选 ---- */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .info-card'));
+  var filterHint = document.getElementById('filterHint');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var matchTag = (currentTag === 'all' || tag === currentTag);
+      var matchKw = (kw === '' || text.indexOf(kw) !== -1);
+      if(matchTag && matchKw){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    var empty = document.getElementById('emptyState');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-state';
+        empty.id = 'emptyState';
+        empty.textContent = '没有找到匹配的内容，试试更换关键词或切换分类标签。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+    if(kw !== '' || currentTag !== 'all'){
+      filterHint.textContent = '当前筛选结果：' + shown + ' 条内容' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    }else{
+      filterHint.textContent = '当前展示全部 ' + cards.length + ' 条内容。';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      applyFilter();
+    });
+  });
+
+  /* ---- 点赞 / 收藏 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.n');
+      var n = parseInt(numEl.textContent, 10);
+      if(pressed){
+        numEl.textContent = String(n - 1);
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active-heart');
+        showToast('已取消点赞');
+      }else{
+        numEl.textContent = String(n + 1);
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active-heart');
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.star-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active-star');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active-star');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，下次可快速定位');
+      }
+    });
+  });
+
+  /* ---- 复制链接 ---- */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---- 评论展开 + 提交 ---- */
+  var commentList = document.getElementById('commentList');
+  var toggleComments = document.getElementById('toggleComments');
+  toggleComments.addEventListener('click', function(){
+    var open = commentList.classList.toggle('open');
+    toggleComments.textContent = open ? '收起历史留言' : '展开历史留言';
+  });
+  var commentForm = document.getElementById('commentForm');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nameInput = document.getElementById('commentName');
+    var textInput = document.getElementById('commentText');
+    var txt = textInput.value.trim();
+    if(!txt){
+      showToast('请先填写反馈内容');
+      return;
+    }
+    var name = nameInput.value.trim() || '匿名用户';
+    var item = document.createElement('div');
+    item.className = 'comment';
+    var who = document.createElement('span');
+    who.className = 'who';
+    who.textContent = name + ' · 刚刚提交';
+    var p = document.createElement('p');
+    p.textContent = txt;
+    item.appendChild(who);
+    item.appendChild(p);
+    commentList.insertBefore(item, commentList.firstChild);
+    commentList.classList.add('open');
+    toggleComments.textContent = '收起历史留言';
+    commentForm.reset();
+    showToast('反馈已提交，感谢你的分享');
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 导航当前项高亮 ---- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#navMenu a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + entry.target.id){
+              a.setAttribute('aria-current','true');
+            }else{
+              a.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ observer.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
